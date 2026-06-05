@@ -1,0 +1,23 @@
+=== CONTACT FORM SUBMISSION ===
+Message ID: MSG20250528996506
+Submission Date: 2025-05-28 13:57:25
+Database Saved: NO
+Storage Method: File Only
+================================
+
+Name: jamal bukhari
+Email: olawnumnijamal@gmail.com
+Subject: asdfghnnbdf
+
+Message:
+asdfghbvcxsdf
+
+================================
+Server Info:
+IP Address: 127.0.0.1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0
+Timestamp: 1748433445
+
+
+DATABASE ERRORS:
+- Could not ensure database table structure

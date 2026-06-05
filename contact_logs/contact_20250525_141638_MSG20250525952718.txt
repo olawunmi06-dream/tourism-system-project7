@@ -1,0 +1,23 @@
+=== CONTACT FORM SUBMISSION ===
+Message ID: MSG20250525952718
+Submission Date: 2025-05-25 14:16:38
+Database Saved: NO
+Storage Method: File Only
+================================
+
+Name: jamal bukhari
+Email: olawunmi2020@gmai.com
+Subject: cancel booking
+
+Message:
+i would like to request to  cnacel the bokming i made yestrerday
+
+================================
+Server Info:
+IP Address: 127.0.0.1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0
+Timestamp: 1748175398
+
+
+DATABASE ERRORS:
+- Could not ensure database table structure

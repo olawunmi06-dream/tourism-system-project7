@@ -1,0 +1,17 @@
+=== CONTACT FORM SUBMISSION (DEBUG) ===
+Message ID: MSG20250523406414
+Submission Date: 2025-05-23 23:12:59
+================================
+
+Name: Test User
+Email: test@example.com
+Subject: Test Contact Form
+
+Message:
+This is a test message to verify that the contact form is working properly.
+
+================================
+Server Info:
+IP Address: 127.0.0.1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0
+Timestamp: 1748034779

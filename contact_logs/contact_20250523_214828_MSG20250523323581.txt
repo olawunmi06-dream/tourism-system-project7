@@ -1,0 +1,23 @@
+=== CONTACT FORM SUBMISSION ===
+Message ID: MSG20250523323581
+Submission Date: 2025-05-23 21:48:28
+Database Saved: NO
+Storage Method: File Only
+================================
+
+Name: jamal bukhari
+Email: olawunmijamal2020@gmail.com
+Subject: a minor problem
+
+Message:
+a minor problem can you pls provide help
+
+================================
+Server Info:
+IP Address: 127.0.0.1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0
+Timestamp: 1748029708
+
+
+DATABASE ERRORS:
+- Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'field list'

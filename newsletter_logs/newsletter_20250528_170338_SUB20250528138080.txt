@@ -1,0 +1,14 @@
+=== NEWSLETTER SUBSCRIPTION ===
+Subscription ID: SUB20250528138080
+Subscription Date: 2025-05-28 17:03:38
+Database Saved: NO
+Storage Method: File Only
+================================
+
+Email: lol@gmail.com
+
+================================
+Server Info:
+IP Address: 127.0.0.1
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0
+Timestamp: 1748444618
